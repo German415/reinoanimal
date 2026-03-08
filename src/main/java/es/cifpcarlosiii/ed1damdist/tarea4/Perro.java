@@ -7,7 +7,7 @@ public class Perro extends Mamifero {
     /**
      * Constructor que inicializa el nombre del perro.
      *
-     * @param nombre Nombre del perro.
+     * @param nombre Nombre del perro
      */
     public Perro(String nombre) {
         super(nombre);

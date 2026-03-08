@@ -6,7 +6,7 @@ package es.cifpcarlosiii.ed1damdist.tarea4;
 public class Gato extends Mamifero {
 
     /**
-     * Número de pelos del gato.
+     * Número de pelos del gato
      */
     private int pelos;
 

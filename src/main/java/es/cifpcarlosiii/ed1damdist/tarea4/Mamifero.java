@@ -7,7 +7,7 @@ package es.cifpcarlosiii.ed1damdist.tarea4;
 public class Mamifero extends Animal {
 
     /**
-     * Constructor que inicializa el nombre del mamífero.
+     * Constructor que inicializa el nombre del mamífero
      *
      * @param nombre Nombre del mamífero.
      */

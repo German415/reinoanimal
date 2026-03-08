@@ -7,7 +7,7 @@ package es.cifpcarlosiii.ed1damdist.tarea4;
 public class Animal {
 
     /**
-     * Nombre del animal.
+     * Nombre del animal
      */
     private String nombre;
 
